@@ -11,7 +11,7 @@
       "program": "${workspaceFolder}/dist/index.js",
       "preLaunchTask": "build",
       "outFiles": ["${workspaceFolder}/dist/**/*.js"],
-      "runtimeExecutable": "/Users/juangarcia/bin/node"
+      "runtimeExecutable": "node"
     }
   ]
   }
